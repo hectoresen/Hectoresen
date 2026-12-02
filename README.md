@@ -19,6 +19,7 @@
 
 ### Current public projects
 - 🏆 **[ArenaCup26](https://github.com/hectoresen/ArenaCup26)** - A platform where users can predict all 104 FIFA World Cup matches, earn points based on correct predictions, climb a real-time leaderboard, and invite friends to compete head-to-head. This is not a betting service: there is no money involved and no material prizes — it's a prediction game designed to make the tournament more exciting and enjoyable with your friends.
+- 🛠️ **[CraftAtlas](https://github.com/hectoresen/CraftAtlas)** - An open-source World of Warcraft: Forever addon for exploring professions, crafting recipes, and material requirements, featuring an interactive crafting catalog, enhanced item tooltips, and real-time crafting material tracking.
 - 🎧 **[Nexum](https://github.com/hectoresen/nexum_mvp)** - A minimal, self-hosted voice and chat communication system
 - ⚔️ **[WarScore](https://github.com/hectoresen/WarScore)** - A World of Warcraft addon that tracks and visualizes PvP statistics, including kills, deaths, K/D ratio, honor, PvP ranks, and combat history—all in a dedicated in-game dashboard.
 - 📋 **[GTDDESK - Getting Things Done](https://github.com/hectoresen/gtddesk)** - A clean, distraction-free to-do list built for seamless sharing
