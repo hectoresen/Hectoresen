@@ -22,6 +22,6 @@
 - 🤖 **[KrawBot](https://krawbot.es/)** - A custom Discord bot designed for server management, automation, and community engagement. Currently in closed beta and under active development.
 - 🛠️ **[CraftAtlas](https://github.com/hectoresen/CraftAtlas)** - An open-source World of Warcraft: Forever addon for exploring professions, crafting recipes, and material requirements, featuring an interactive crafting catalog, enhanced item tooltips, and real-time crafting material tracking.
 - 🎧 **[Nexum](https://github.com/hectoresen/nexum_mvp)** - A minimal, self-hosted voice and chat communication system
-- ⚔️ **[WarScore](https://github.com/hectoresen/WarScore)** - A World of Warcraft addon that tracks and visualizes PvP statistics, including kills, deaths, K/D ratio, honor, PvP ranks, and combat history—all in a dedicated in-game dashboard.
+- ⚔️ **[WarScore](https://github.com/hectoresen/WarScore)** - An open-source World of Warcraft Forever addon that shows your PvP rank, Honor, honorable kills, PvP deaths, HK/D ratio, and battleground stats in one in-game dashboard. [Download on CurseForge](https://www.curseforge.com/wow/addons/warscore).
 - 📋 **[GTDDESK - Getting Things Done](https://github.com/hectoresen/gtddesk)** - A clean, distraction-free to-do list built for seamless sharing
 - 🤼‍♂️ **[Bjj WebApp](https://github.com/hectoresen/bjj_webapp)** - A social network for jiu-jitsu enthusiasts: share and save videos, connect with friends, and explore curated content—all by invitation.
